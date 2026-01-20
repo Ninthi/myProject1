@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="header">
+        <div class="header__top">
+            <div class="container">
+                <div class="header__menu">
+                    <a class="logo" href="#">
+                        <img src="img/Sport News.svg" alt="">
+                    </a>
+                    <nav class="menu">
+                        <ul class="menu__list">
+                            <li class="menu__item">
+                                <a class="menu__link" href="#">Home</a>
+                            </li>
+                            <li class="menu__item">
+                                <a class="menu__link" href="#">Category</a>
+                            </li>
+                            <li class="menu__item">
+                                <a class="menu__link" href="#">Trending News</a>
+                            </li>
+                            <li class="menu__item">
+                                <a class="menu__link" href="#">Recent News</a>
+                            </li>
+                            <li class="menu__item">
+                                <a class="menu__link" href="#">Clubs Ranking</a>
+                            </li>
+                            <li class="menu__item">
+                                <a class="menu__link" href="#">Sports Article</a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <div class="search">
+                        <button class="menu__btn" id="searchBtn" type="button">
+                            <img class="menu__btn-img" src="img/Vector.svg" alt="">
+                            <span>Search</span>
+                        </button>
+                        <form class="search__form" id="searchForm">
+                            <svg class="search__icon" width="16" height="16" fill="none" viewBox="0 0 24 24">
+                                <path fill="#888"
+                                    d="M21 20l-5.6-5.6a7 7 0 1 0-1.4 1.4L20 21zM4 10a6 6 0 1 1 12 0A6 6 0 0 1 4 10z" />
+                            </svg>
+                            <input class="search__input" type="text" placeholder="Search..">
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="main">
+
+        <div class="main__inner">
+            <div class="container">
+                <div class="main__inner-main">
+                    <img class="main__inner-bg" src="img/basketBG.png" alt="">
+                    <h1 class="main__title">
+                        Top <br> scorer to <br> the final <br> match
+                    </h1>
+                    <img class="main__inner-img" src="img/basketballplayer.png" alt="">
+                    <div class="main__inner-content">
+                        <p class="main__subtext">
+                            The EuroLeague Finals Top Scorer is the individual
+                            award for the player that gained the highest points
+                            in the EuroLeague Finals
+                        </p>
+                        <a class="main__inner-btn" href="#">continue reading</a>
+                    </div>
+                    <div class="main__inner-box">
+                        <div class="main__inner-items">
+                            <a href="#" class="main__inner-boxtitle">
+                                Today
+                            </a>
+                            <a class="main__inner-sidebar__img" style="background-image: url(img/sidbar1.jpg);"
+                                href="#">
+                                <p class="main__inner-sidebar__title">Race98 - 03 June 2023</p>
+                                <h4 class="main__inner-sidebar__text">Ethiopian runners took the top four spots.</h4>
+                            </a>
+                            <a class="main__inner-sidebar__img" style="background-image: url(img/sidbar2.jpg);"
+                                href="#">
+                                <p class="main__inner-sidebar__title">INDYCAR - 03 June 2023</p>
+                                <h4 class="main__inner-sidebar__text">IndyCar Detroit: Dixon quickest in second
+                                    practice
+                                </h4>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="category">
+            <div class="container">
+                <h4 class="category__title">Category</h4>
+                <div class="category__box">
+                    <div class="category__box-items">
+                        <p class="category__text"><span>Football</span></p>
+                        <div class="category__img-wrap">
+                            <img class="category__img" src="img/category-football.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="category__box-items">
+                        <div class="category__img-wrap">
+                            <img class="category__imgs" src="img/category-bascetball.jpg" alt="">
+                        </div>
+                        <p class="category__text"><span class="ballspan">bascket ball</span></p>
+                    </div>
+                    <div class="category__box-items">
+                        <p class="category__text"><span>car sport</span></p>
+                        <div class="category__img-wrap">
+                            <img class="category__img" src="img/category-car.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="category__box-items">
+                        <div class="category__img-wrap">
+                            <img class="category__img" src="img/category-ball.jpg" alt="">
+                        </div>
+                        <p class="category__text"><span>Table Tennis</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="news">
+            <div class="container">
+                <div class="news__inner">
+                    <div class="news__tranding">
+                        <h4 class="news__title">
+                            Trending News
+                        </h4>
+                        <ul class="news__list">
+                            <li class="news__item">
+                                <a class="news__link" href="#">
+                                    <img class="news__img" src="img/horse.jpg" alt="">
+                                    <div class="news__content">
+                                        <p class="news__item-subtext">Race98 - 03 June 2023</p>
+                                        <h5 class="news__item-subtitle">6-Year-Old Horse Dies at Belmont Park After Race
+                                            Injury</h5>
+                                        <p class="news__item-text">NEW YORK—A 6-year-old horse died after being injured
+                                            in a race at Belmont Park ahead of next week’s</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="news__item">
+                                <a class="news__link news__link-border" href="#">
+                                    <img class="news__img" src="img/biks.jpg" alt="">
+                                    <div class="news__content">
+                                        <p class="news__item-subtext l1">Jony.Ls - 03 June 2023</p>
+                                        <h5 class="news__item-subtitle">Savilia Blunk Embraces Longer Season with World
+                                            Cup
+                                        </h5>
+                                        <p class="news__item-text">Last year, Savilia Blunk took a more conservative
+                                            approach to her first season as an Elite Class athlete, skipping some</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="news__item">
+                                <a class="news__link" href="#">
+                                    <img class="news__img" src="img/arena.jpg" alt="">
+                                    <div class="news__content">
+                                        <p class="news__item-subtext l1">King.F - 03 June 2023</p>
+                                        <h5 class="news__item-subtitle">Ryan Garcia is fighting again, this time on
+                                            social
+                                            media</h5>
+                                        <p class="news__item-text">Boxing star Ryan Garcia and his promoter, Hall of
+                                            Fame
+                                            fighter Oscar De La Hoya, reignited their war of words via Twitter on</p>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="news__card">
+                        <a class="card__btn" href="#">Cycling</a>
+                        <a class="card__link" href="#">
+                            <div class="card__content">
+                                <p class="card__date">Debits - 03 June 2023</p>
+                                <h3 class="card__title">DISCOVER THE MEMBER BENEFITS OF USA CYCLING!</h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="slider">
+            <div class="container">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <span class="swiper__tag">Football</span>
+                            <div class="block__slider-text">
+                                <p class="block__slider-date">Agence France-Presse - 04 June 2023</p>
+                                <h3 class="block__slider-title">Lionel Messi Leaving Ligue 1 Team Paris Saint-Germain,
+                                    Club
+                                    Confirms</h3>
+                                <p class="block__slider-description">The EuroLeague Finals Top Scorer is the individual
+                                    award for the player that gained the highest points in the EuroLeague Finals</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <span class="swiper__tag">mootbal</span>
+                            <div class="block__slider-text">
+                                <p class="block__slider-date">Agence France-Presse - 04 June 2023</p>
+                                <h3 class="block__slider-title">Lionel Messi Leaving Ligue 1 Team Paris Saint-Germain,
+                                    Club
+                                    Confirms</h3>
+                                <p class="block__slider-description">The EuroLeague Finals Top Scorer is the individual
+                                    award for the player that gained the highest points in the EuroLeague Finals</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <span class="swiper__tag">gootball</span>
+                            <div class="block__slider-text">
+                                <p class="block__slider-date">Agence France-Presse - 04 June 2023</p>
+                                <h3 class="block__slider-title">Lionel Messi Leaving Ligue 1 Team Paris Saint-Germain,
+                                    Club
+                                    Confirms</h3>
+                                <p class="block__slider-description">The EuroLeague Finals Top Scorer is the individual
+                                    award for the player that gained the highest points in the EuroLeague Finals</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <span class="swiper__tag">pootball</span>
+                            <div class="block__slider-text">
+                                <p class="block__slider-date">Agence France-Presse - 04 June 2023</p>
+                                <h3 class="block__slider-title">Lionel Messi Leaving Ligue 1 Team Paris Saint-Germain,
+                                    Club
+                                    Confirms</h3>
+                                <p class="block__slider-description">The EuroLeague Finals Top Scorer is the individual
+                                    award for the player that gained the highest points in the EuroLeague Finals</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-nav">
+                    <div class="swiper-button-prev">
+                        <svg width="27" height="15" viewBox="0 0 27 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M25.0781 8.36401C25.6304 8.36401 26.0781 7.9163 26.0781 7.36401C26.0781 6.81173 25.6304 6.36401 25.0781 6.36401L25.0781 8.36401ZM0.291738 6.65691C-0.0987854 7.04743 -0.0987854 7.6806 0.291739 8.07112L6.6557 14.4351C7.04623 14.8256 7.67939 14.8256 8.06991 14.4351C8.46044 14.0446 8.46044 13.4114 8.06991 13.0209L2.41306 7.36402L8.06991 1.70716C8.46044 1.31664 8.46044 0.683472 8.06991 0.292947C7.67939 -0.097577 7.04622 -0.0975769 6.6557 0.292947L0.291738 6.65691ZM25.0781 6.36401L0.998846 6.36402L0.998846 8.36402L25.0781 8.36401L25.0781 6.36401Z"
+                                fill="#EBEEF3" />
+                        </svg>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-next">
+                        <svg width="27" height="15" viewBox="0 0 27 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M1 6.36401C0.447715 6.36401 0 6.81173 0 7.36401C0 7.9163 0.447715 8.36401 1 8.36401V6.36401ZM25.7864 8.07112C26.1769 7.6806 26.1769 7.04743 25.7864 6.65691L19.4224 0.292946C19.0319 -0.0975785 18.3987 -0.0975785 18.0082 0.292946C17.6177 0.68347 17.6177 1.31664 18.0082 1.70716L23.6651 7.36401L18.0082 13.0209C17.6177 13.4114 17.6177 14.0446 18.0082 14.4351C18.3987 14.8256 19.0319 14.8256 19.4224 14.4351L25.7864 8.07112ZM1 8.36401L25.0793 8.36401V6.36401L1 6.36401V8.36401Z"
+                                fill="#EBEEF3" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="clubs">
+            <div class="container">
+                <div class="clubs__inner">
+                    <h3 class="club__title">Recent News</h3>
+                    <div class="club__news">
+                        <article class="club__main">
+                            <p class="club__data">Day 5 Highlights</p>
+                            <p class="club__text">Baku 2023 World Taekwondo Championships</p>
+                        </article>
+                        <aside class="club__new">
+                            <ul class="club__list">
+                                <li class="club__items">
+                                    <article class="club__item">
+                                        <a class="club__link" href="#">
+                                            <img class="club__img" src="img/club-item1.jpg" alt="">
+                                            <div class="club__content">
+                                                <p class="club__item-data">#Pollar. 87 - 12 July 2023</p>
+                                                <p class="club__item-text">Baku 2023 Taekwondo Championships</p>
+                                            </div>
+                                        </a>
+                                    </article>
+                                </li>
+                                <li class="club__items">
+                                    <article class="club__item">
+                                        <a class="club__link" href="#">
+                                            <img class="club__img" src="img/club-item2.jpg" alt="">
+                                            <div class="club__content">
+                                                <p class="club__item-data">#Goft. Toni - 20 July 2023</p>
+                                                <p class="club__item-text">Open Championship Royal Liverpool Golf</p>
+                                            </div>
+                                        </a>
+                                    </article>
+                                </li>
+                                <li class="club__items">
+                                    <article class="club__item">
+                                        <a class="club__link" href="#">
+                                            <img class="club__img" src="img/club-item3.jpg" alt="">
+                                            <div class="club__content">
+                                                <p class="club__item-data">#Cricket. Toni - 27 July 2023</p>
+                                                <p class="club__item-text">Ireland Tour of England Test 2023</p>
+                                            </div>
+                                        </a>
+                                    </article>
+                                </li>
+                            </ul>
+                            <a class="club__button" href="#">
+                                More
+                                <img class="club__arrow" src="img/club-arrow.svg" alt="">
+                            </a>
+                        </aside>
+                    </div>
+                    <aside class="club__ranking">
+
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
