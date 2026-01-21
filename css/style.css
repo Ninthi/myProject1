@@ -597,48 +597,62 @@ body {
     width: auto !important;
 }
 
-.clubs {
-    padding: 40px 0;
-}
 
-.clubs__inner {
-    display: grid;
-    grid-template-columns: 3fr 3fr;
+
+
+
+.club__row {
+    display: flex;
+    align-items: flex-start;
     gap: 30px;
+    margin-bottom: 70px;
 }
 
-.club__news {
-    display: grid;
-    grid-template-columns: 3fr 1fr;
-    gap: 30px;
-    width: 249px;
-    height: 230px;
+.club__left,
+.club__right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
 
-.club__title {
-    grid-column: 1 / -1;
-    font-weight: 400;
+.club__title{
+    font-weight: 415;
     font-size: 28px;
     line-height: 136%;
+    margin-bottom: 14px;
 }
 
-.club__main {
-    position: relative;
-    border-radius: 6px;
-    padding: 12px;
-    color: #fff;
-    background-image: url(../img/club-fight.jpg);
-    background-size: cover;
-    background-position: center;
+.club__layout {
+    display: flex;
+    gap: 30px;
+}
+
+.club__new,
+.club__new-box {
     width: 270px;
     height: 300px;
+}
+
+.club__new {
+    background-image: url(../img/club-fight.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
+    padding: 12px;
     overflow: hidden;
+    border-radius: 6px;
 }
 
-.club__main::before {
+.club__new>* {
+    position: relative;
+    z-index: 1;
+}
+
+.club__new::before {
     content: '';
     position: absolute;
     bottom: 0;
@@ -650,62 +664,67 @@ body {
     background: linear-gradient(135deg, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0.3) 100%);
 }
 
-.club__main * {
-    position: relative;
-}
-
-.club__data {
+.club__new-date {
     font-weight: 500;
     font-size: 10px;
     line-height: 101%;
     color: #ebeef3;
-    margin-bottom: 5px;
-    opacity: .9;
 }
 
-.club__text {
+.club__new-text {
     font-weight: 410;
     font-size: 16px;
     line-height: 124%;
     color: #ebeef3;
 }
 
-.club__new {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    position: relative;
-    background: #ebeef3;
+.club__new-box {
+    background: #EBEEF3;
     border-radius: 6px;
-    height: 300px;
-    width: 270px;
+    padding: 14px;
+    flex-direction: column;
+    position: relative;
+    gap: 10px;
 }
 
 .club__list {
     display: flex;
     flex-direction: column;
-    padding: 0;
+    gap: 10px;
     margin: 0;
-    padding-left: 14px;
-
+    padding: 0;
 }
 
-.club__items {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-
-.club__item a {
+.clublink {
     display: flex;
-    gap: 7px;
-    text-decoration: none;
-    color: inherit;
-    padding-top: 10px;
-    padding-bottom: 0;
+    align-items: center;
+    gap: 10px;
 }
 
-.club__img {
+.clublink p {
+    margin: 0;
+}
+
+.club__news-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.club__box-date {
+    font-weight: 500;
+    font-size: 10px;
+    line-height: 101%;
+    color: rgba(38, 38, 38, 0.6);
+}
+
+.club__box-text {
+    font-weight: 410;
+    font-size: 16px;
+    line-height: 124%;
+}
+
+.club__news-img {
     border-radius: 3px;
     width: 70px;
     height: 70px;
@@ -713,33 +732,12 @@ body {
     flex-shrink: 0;
 }
 
-.club__content {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    margin-top: 4px;
-}
-
-.club__item-data {
-    font-weight: 500;
-    font-size: 10px;
-    line-height: 101%;
-    color: rgba(38, 38, 38, 0.6);
-}
-
-.club__item-text {
-    font-weight: 410;
-    font-size: 16px;
-    line-height: 124%;
-}
-
-.club__button {
+.club__item-button {
     position: absolute;
-    bottom: 20px;
-    left: 95px;
-    margin-top: auto;
-    align-self: flex-start;
-    display: inline-block;
+    bottom: 17px;
+    left: 96px;
+    display: flex;
+    justify-content: center;
     align-items: center;
     border-radius: 3px;
     padding: 6px 12px 6px 7px;
@@ -748,19 +746,58 @@ body {
     background: #b8c2ce;
     font-weight: 500;
     font-size: 14px;
+    line-height: 28px;
     letter-spacing: 0.01em;
     text-align: center;
     color: #fff;
-    gap: 4px;
-}
-
-.club__button:hover {
-    background: #92a7c7;
+    gap: 8px;
 }
 
 .club__ranking {
-    background: #fff;
-    border-radius: 16px;
+    background: #EBEEF3;
+    border-radius: 6px;
     width: 570px;
     height: 300px;
 }
+
+/* .club__layout{
+    display: flex;
+    gap: 30px;
+}
+.club__inner-title{
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.club__box{
+    margin-left: auto;
+}
+
+.club__new{
+    background-image: url(../img/club-fight.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    width: 270px;
+    height: 300px;
+    border-radius: 6px;
+}
+
+.club__new-box{
+    width: 100%;
+    width: 270px;
+    height: 300px;
+    border-radius: 6px;
+    background-color: #EBEEF3;
+}
+
+.club__ranking{
+    width: 100%;
+    width: 570px;
+    height: 300px;
+    border-radius: 6px;
+    background: #EBEEF3;
+} */
