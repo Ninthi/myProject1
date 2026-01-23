@@ -714,14 +714,14 @@ body {
 .club__box-date {
     font-weight: 500;
     font-size: 10px;
-    line-height: 101%;
+    line-height: 11px;
     color: rgba(38, 38, 38, 0.6);
 }
 
 .club__box-text {
-    font-weight: 410;
-    font-size: 16px;
-    line-height: 124%;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
 }
 
 .club__news-img {
@@ -753,51 +753,74 @@ body {
     gap: 8px;
 }
 
+.club__right{
+    width: 100%; 
+    height: 100%;
+    max-width: 570px;
+    max-height: 300px;
+}
+
 .club__ranking {
-    background: #EBEEF3;
-    border-radius: 6px;
-    width: 570px;
-    height: 300px;
-}
-
-/* .club__layout{
-    display: flex;
-    gap: 30px;
-}
-.club__inner-title{
-    display: flex;
-    margin-bottom: 20px;
-}
-
-.club__box{
-    margin-left: auto;
-}
-
-.club__new{
-    background-image: url(../img/club-fight.jpg);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    width: 270px;
-    height: 300px;
-    border-radius: 6px;
-}
-
-.club__new-box{
-    width: 100%;
-    width: 270px;
-    height: 300px;
-    border-radius: 6px;
-    background-color: #EBEEF3;
-}
-
-.club__ranking{
-    width: 100%;
-    width: 570px;
-    height: 300px;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
     border-radius: 6px;
     background: #EBEEF3;
-} */
+}
+
+.club__ranking thead th{
+    padding: 6px;
+    font-weight: 700;
+    font-size: 16px;
+    text-transform: capitalize;
+    color: #262626;
+    text-align: center;
+}
+
+.club__ranking thead th:first-child,
+.club__ranking thead th:nth-child(2){
+    text-align: left;
+}
+
+.club__ranking th:first-child,
+.club__ranking td:first-child {
+    width: 24px;
+}
+
+.club__ranking th:nth-child(2),
+.club__ranking td:nth-child(2) {
+    width: 220px;
+}
+.club__ranking tbody td:first-child {
+    vertical-align: top;
+    padding-top: 11px; /* или 3px — подбирай по вкусу */
+    font-weight: 600;
+}
+
+.club__ranking tbody td{
+    padding: 10px 8px;
+    text-align: center;
+    border-bottom: 1px solid #b8c2ce;
+}
+
+.club__ranking tbody td:first-child,
+.club__ranking tbody td:nth-child(2){
+    text-align: left;
+}
+
+.club__ranking tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.club-cell{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.club-logo{
+    width: 24px;
+    height: 24px;
+}
