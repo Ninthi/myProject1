@@ -23,12 +23,12 @@ const swiper = new Swiper('.mySwiper', {
   loop: true, 
 
   navigation: {
-    nextEl: '.swiper-button-next',
-    prevEl: '.swiper-button-prev',
+    nextEl: '.slider .swiper-button-next',
+    prevEl: '.slider .swiper-button-prev',
   },
 
   pagination: {
-    el: '.swiper-pagination',
+    el: '.slider .swiper-pagination',
     clickable: true,
     renderBullet: function (index, className) {
       return `<span class="page-num ${className}">${index + 1}</span>`;
@@ -39,4 +39,22 @@ const swiper = new Swiper('.mySwiper', {
     delay: 3000,         
     disableOnInteraction: false, 
   },
+});
+
+//---------------------- 
+
+new Swiper('.swiper-article', {
+  slidesPerView: 3,
+  spaceBetween: 30,
+  loop: true,
+
+  autoplay: {
+    delay: 3000,
+    disableOnInteraction: false,
+  },
+
+    navigation: {
+      nextEl: '.article-nav .swiper-button-next',
+      prevEl: '.article-nav .swiper-button-prev',
+    },
 });
