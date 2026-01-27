@@ -58,3 +58,29 @@ new Swiper('.swiper-article', {
       prevEl: '.article-nav .swiper-button-prev',
     },
 });
+
+
+new Swiper('.my-swiper', {
+  
+  slidesPerView: 1,
+  spaceBetween: 20,
+  loop: true, 
+
+  navigation: {
+    nextEl: '.my-swiper .swiper-button-next',
+    prevEl: '.my-swiper .swiper-button-prev',
+  },
+
+  pagination: {
+    el: '.my-swiper .footer__pagination',
+    clickable: true,
+    renderBullet: function (index, className) {
+      return `<span class="page-nums ${className}">${index + 1}</span>`;
+    },
+  },
+
+  autoplay: {
+    delay: 3000,         
+    disableOnInteraction: false, 
+  },
+});
